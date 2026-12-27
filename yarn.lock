@@ -4289,18 +4289,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/typescript-build@npm:^3.0.0":
-  version: 3.0.1
-  resolution: "@nuxt/typescript-build@npm:3.0.1"
+"@nuxt/typescript-build@npm:^3.0.1":
+  version: 3.0.2
+  resolution: "@nuxt/typescript-build@npm:3.0.2"
   dependencies:
-    consola: ^2.15.3
+    consola: ^3.0.0
     defu: ^6.0.0
     fork-ts-checker-webpack-plugin: 6.5.3
     ts-loader: 8.4.0
   peerDependencies:
     "@nuxt/types": ">=2.13.1"
     typescript: 4.x || 5.x
-  checksum: 1af306f5423c318f25eaff80477ee1bf966b6dcb9ec3fff57f750296e751730bd4c6af8c899da0a5737d95095d32ca96c3d7653b897f94fb76c355dae9428913
+  checksum: 58a6b453686003e54ab216e2514503609e55ede4b70693a9deebba50bfbe1a1ab0832a16373c8205eb19c83e9bddfaf91d3d73cb05dae957616f56a28004c744
   languageName: node
   linkType: hard
 
@@ -8744,7 +8744,7 @@ __metadata:
     "@commitlint/cli": ^17.1.2
     "@commitlint/config-conventional": ^17.1.0
     "@nuxt/types": ^2.15.8
-    "@nuxt/typescript-build": ^3.0.0
+    "@nuxt/typescript-build": ^3.0.1
     "@nuxtjs/eslint-config-typescript": ^11.0.0
     "@nuxtjs/eslint-module": ^3.1.0
     "@nuxtjs/stylelint-module": ^4.1.0
@@ -9095,6 +9095,13 @@ __metadata:
   version: 2.15.3
   resolution: "consola@npm:2.15.3"
   checksum: 8ef7a09b703ec67ac5c389a372a33b6dc97eda6c9876443a60d76a3076eea0259e7f67a4e54fd5a52f97df73690822d090cf8b7e102b5761348afef7c6d03e28
+  languageName: node
+  linkType: hard
+
+"consola@npm:^3.0.0":
+  version: 3.4.2
+  resolution: "consola@npm:3.4.2"
+  checksum: 32d1339e0505842f033ca34cb4572a841281caa367f438b785d3b284ab2a06134f009e605908480402c5f57f56c1e3210090c37e6417923416f76ce730d39361
   languageName: node
   linkType: hard
 
